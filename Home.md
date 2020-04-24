@@ -6,3 +6,8 @@
 > Go to the API tab under your account                                                                                         
 > Create a API key
 
+Creating A{I key for Greynoise:
+> Go to https://viz.greynoise.io/signup
+> Create an account
+> Go to the account tab
+> grab the API key
